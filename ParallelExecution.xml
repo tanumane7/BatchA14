@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test" parallel="classes">
+    <classes>
+      <class name="DataProviderAnnotation.DataProvideDynamicWay"/>
+      <class name="DDT.ReadFromExcel"/>
+      <class name="DataProviderAnnotation.DataProviderAndDDT"/>
+      <class name="Basic.Launch"/>
+      <class name="DDT.RealTimeProperties"/>
+      <class name="ConfigurationAnnotation.MultipleTestAnnotationOrder"/>
+      <class name="Basic.HybridClass"/>
+      <class name="ConfigurationAnnotation.ChronologicalOrder"/>
+      <class name="Basic.TestCase1"/>
+      <class name="DataProviderAnnotation.DifferentData"/>
+      <class name="DDT.ReadProperties"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
